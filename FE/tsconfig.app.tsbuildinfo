@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/components/chatinput.tsx","./src/components/evalmodal.tsx","./src/components/messagebubble.tsx","./src/hooks/usechat.ts","./src/pages/chat.tsx","./src/pages/login.tsx","./src/types/index.ts"],"version":"5.9.3"}
